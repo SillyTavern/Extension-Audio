@@ -21,6 +21,7 @@ import { SlashCommandArgument } from '../../../slash-commands/SlashCommandArgume
 import { SlashCommandEnumValue, enumTypes } from '../../../slash-commands/SlashCommandEnumValue.js';
 import { enumIcons } from '../../../slash-commands/SlashCommandCommonEnumsProvider.js';
 import { isMobile } from '../../../RossAscends-mods.js';
+import { t } from '../../../i18n.js';
 export { MODULE_NAME };
 
 const extensionName = 'Extension-Audio';
@@ -1071,11 +1072,11 @@ jQuery(async () => {
     SlashCommandParser.addCommandObject(SlashCommand.fromProps({
         name: 'music',
         aliases: ['bgm'],
-        helpString: 'Force change of bgm for given file.',
+        helpString: t`Force change of bgm for given file.`,
         callback: setBGMSlashCommand,
         unnamedArgumentList: [
             SlashCommandArgument.fromProps({
-                description: 'file path',
+                description: t`file path`,
                 isRequired: true,
                 acceptsMultiple: false,
                 enumProvider: () => Array.from(document.querySelectorAll('[id=audio_bgm_select] option')).map(o => new SlashCommandEnumValue(o instanceof HTMLOptionElement && o.value, null, enumTypes.enum, enumIcons.file)),
@@ -1085,11 +1086,11 @@ jQuery(async () => {
 
     SlashCommandParser.addCommandObject(SlashCommand.fromProps({
         name: 'ambient',
-        helpString: 'Force change of ambient audio for given file.',
+        helpString: t`Force change of ambient audio for given file.`,
         callback: setAmbientSlashCommand,
         unnamedArgumentList: [
             SlashCommandArgument.fromProps({
-                description: 'file path',
+                description: t`file path`,
                 isRequired: true,
                 acceptsMultiple: false,
                 enumProvider: () => Array.from(document.querySelectorAll('[id=audio_ambient_select] option')).map(o => new SlashCommandEnumValue(o instanceof HTMLOptionElement && o.value, null, enumTypes.enum, enumIcons.file)),
