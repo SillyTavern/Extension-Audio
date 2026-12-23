@@ -1,0 +1,21 @@
+{
+    "Dynamic Audio": "Audio dynamique",
+    "Enabled": "Activé",
+    "Enable expression BGM switch (req. character expression)": "Adapter la musique à l'expression du personnage (nécessite les expressions de personnages)",
+    "Debug": "Débogage",
+    "Refresh assets": "Actualiser les ressources",
+    "Music": "Musique",
+    "Ambient": "Ambiance",
+    "Music update cooldown (in seconds)": "Délai minimum entre deux changements de musique (en secondes)",
+    "audio_hint_title": "Astuce :",
+    "audio_hint_1": "Créez un nouveau dossier dans",
+    "audio_hint_2": "et donnez-lui le nom du personnage. À l'intérieur, créez un dossier nommé",
+    "audio_hint_3": "et placez-y les musiques associées aux expressions. Les noms de fichiers doivent suivre le modèle :",
+    "audio_hint_pattern": "[expression]_[numéro].mp3",
+    "audio_hint_4": "Par défaut, l'un des fichiers",
+    "audio_hint_neutral": "neutral_[numéro].mp3",
+    "audio_hint_5": "sera joué si le module de classification n'est pas actif.",
+    "Force change of bgm for given file.": "Force le passage à la musique de fond indiquée.",
+    "Force change of ambient audio for given file.": "Force le passage au son d'ambiance indiqué.",
+    "file path": "chemin du fichier"
+}
