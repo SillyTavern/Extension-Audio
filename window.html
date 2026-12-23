@@ -1,29 +1,29 @@
 <div id="audio_settings">
     <div class="inline-drawer">
         <div class="inline-drawer-toggle inline-drawer-header">
-            <b>Dynamic Audio</b>
+            <b data-i18n="Dynamic Audio">Dynamic Audio</b>
             <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
         </div>
         <div class="inline-drawer-content">
             <div>
                 <label class="checkbox_label" for="audio_enabled">
                     <input type="checkbox" id="audio_enabled" name="audio_enabled">
-                    <small>Enabled</small>
+                    <small data-i18n="Enabled">Enabled</small>
                 </label>
                 <div id="audio_bgm_dynamic_enable_div">
                     <label class="checkbox_label" for="audio_dynamic_bgm_enabled">
                         <input type="checkbox" id="audio_dynamic_bgm_enabled" name="audio_dynamic_bgm_enabled">
-                        <small>Enable expression BGM switch (req. character expression)</small>
+                        <small data-i18n="Enable expression BGM switch (req. character expression)">Enable expression BGM switch (req. character expression)</small>
                     </label>
                 </div>
                 <div id="audio_debug_div">
                     <label class="checkbox_label" for="audio_debug">
                         <input type="checkbox" id="audio_debug" name="audio_debug">
-                        <small>Debug</small>
+                        <small data-i18n="Debug">Debug</small>
                     </label>
                 </div>
                 <div class="flex row-reverse align-center justify-end gap-12">
-                    <label for="audio_refresh_assets">Refresh assets</label>
+                    <label for="audio_refresh_assets" data-i18n="Refresh assets">Refresh assets</label>
                     <div id="audio_refresh_assets" class="menu_button btn-refresh">
                         <i class="fa-solid fa-refresh fa-lg"></i>
                     </div>
@@ -31,7 +31,7 @@
             </div>
             <div>
                 <div class="audio-ui-block">
-                    <label for="audio_bgm_volume_slider">Music</label>
+                    <label for="audio_bgm_volume_slider" data-i18n="Music">Music</label>
                     <div class="audio-container">
                         <div class="mute-div">
                             <div id="audio_bgm_mute" class="menu_button audio-player-button">
@@ -59,7 +59,7 @@
                     <audio id="audio_bgm" controls src="">
                 </div>
                 <div>
-                    <label for="audio_ambient_volume_slider">Ambient</label>
+                    <label for="audio_ambient_volume_slider" data-i18n="Ambient">Ambient</label>
                     <div class="audio-container">
                         <div class="mute-div">
                             <div id="audio_ambient_mute" class="menu_button audio-player-button">
@@ -82,20 +82,23 @@
                     <audio id="audio_ambient" controls src="">
                 </div>
                 <div>
-                    <label for="audio_bgm_cooldown">Music update cooldown (in seconds)</label>
+                    <label for="audio_bgm_cooldown" data-i18n="Music update cooldown (in seconds)">Music update cooldown (in seconds)</label>
                     <input id="audio_bgm_cooldown" class="text_pole wide30p">
                 </div>
             </div>
             <div>
-                <b>Hint:</b>
+                <b data-i18n="audio_hint_title">Hint:</b>
                 <i>
-                    Create new folder in the
+                    <span data-i18n="audio_hint_1">Create new folder in the</span>
                     <b>/data/&lt;user-handle&gt;/characters/</b>
-                    folder and name it as the name of the character.
-                    Create a folder name <b>bgm</b> inside of it.
-                    Put bgm music with expressions there. File names should follow the pattern:
-                    <it>[expression_label]_[number].mp3</it>
-                    By default one of the <it>neutral_[number].mp3</it> will play if classify module is not active.
+                    <span data-i18n="audio_hint_2">folder and name it as the name of the character. Create a folder name</span>
+                    <b>bgm</b>
+                    <span data-i18n="audio_hint_3">inside of it. Put bgm music with expressions there. File names should follow the pattern:</span>
+                    <it data-i18n="audio_hint_pattern">[expression_label]_[number].mp3</it>
+                    <br>
+                    <span data-i18n="audio_hint_4">By default one of the</span>
+                    <it data-i18n="audio_hint_neutral">neutral_[number].mp3</it>
+                    <span data-i18n="audio_hint_5">will play if classify module is not active.</span>
                 </i>
             </div>
         </div>
